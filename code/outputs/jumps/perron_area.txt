@@ -1,0 +1,18 @@
+PASS T self-adjoint (t^2=0.36 r=0.300)
+PASS T invertible (r!=0)
+PASS T maps psd pairs to psd pairs
+PASS T self-adjoint (t^2=0.90 r=-0.700)
+PASS T invertible (r!=0)
+PASS T maps psd pairs to psd pairs
+PASS T self-adjoint (t^2=0.50 r=0.999)
+PASS T invertible (r!=0)
+PASS T maps psd pairs to psd pairs
+PASS T singular at r=0 (why 0<|r| is assumed)
+PASS B self-adjoint; P psd; -1 is also an eigenvalue of T Bbar (bipartite sides)
+PASS left eigenvector Bbar P and D rho(T E) = P:EP/P:Bbar P (max err 1.15e-09)
+  admissible size of the linear term / h: ['0.507', '0.502', '0.500', '0.500', '0.500']
+PASS (c) the admissible first-order term is O(h)
+PASS h=0.200: |trapezoid error| 1.507e-04 <= h^3/12 sup|f''| 1.680e-04, ratio to h^4 0.094
+PASS h=0.100: |trapezoid error| 8.875e-06 <= h^3/12 sup|f''| 9.417e-06, ratio to h^4 0.089
+PASS h=0.050: |trapezoid error| 5.378e-07 <= h^3/12 sup|f''| 5.547e-07, ratio to h^4 0.086
+RESULT: PASS

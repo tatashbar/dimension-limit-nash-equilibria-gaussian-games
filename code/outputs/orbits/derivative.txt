@@ -1,0 +1,7 @@
+n=5: dPhi/dlam formula 0.5754632658  finite difference 0.5739751955  gap 1.49e-03;  d/ds2 formula 1.8582906755  fd 1.8582907168  gap 4.13e-08
+n=6: dPhi/dlam formula 0.5746514572  finite difference 0.5749538651  gap 3.02e-04;  d/ds2 formula 1.8566405156  fd 1.8566405567  gap 4.11e-08
+n=7: dPhi/dlam formula 0.5748208132  finite difference 0.5747524158  gap 6.84e-05;  d/ds2 formula 1.8569887024  fd 1.8569887435  gap 4.12e-08
+n=8: dPhi/dlam formula 0.5747840322  finite difference 0.5747933145  gap 9.28e-06;  d/ds2 formula 1.8569137506  fd 1.8569137917  gap 4.11e-08
+lambda-formula gaps: ['1.49e-03', '3.02e-04', '6.84e-05', '9.28e-06']
+note: quadrature test only (simulation-type evidence), not a proof
+RESULT: PASS

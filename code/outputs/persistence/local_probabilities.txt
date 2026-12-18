@@ -1,0 +1,4 @@
+PASS 15 deterministic two-sided games with 1, 2 or 3 blocks
+PASS independent endpoint factorization and hard normalization
+PASS 75 exact subset domination and defect monotonicity checks
+RESULT: PASS

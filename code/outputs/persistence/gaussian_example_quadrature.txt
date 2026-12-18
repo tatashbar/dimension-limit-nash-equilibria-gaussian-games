@@ -1,0 +1,9 @@
+s^2=t^2=lambda=1/2. All values use float quadrature.
+       n  E[tanh^2]    E[g^2]/n     E[F'']/n     cancellation
+       4  0.325102958  0.033493491  0.133287574  0.099794083
+      64  0.478799189  0.194451516  0.221228138  0.026776622
+    1024  0.498545595  0.220285336  0.222217583  0.001932247
+   16384  0.499908489  0.222100216  0.222222204  0.000121988
+  262144  0.499994278  0.222214593  0.222222222  0.000007629
+PASS integration-by-parts identities and large-block numerical check
+RESULT: PASS

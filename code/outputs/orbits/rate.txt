@@ -1,0 +1,11 @@
+A k=1: u*=sqrt(a)/D**(1/4), min=2*sqrt(a)/D**(1/4), D-exponent=-1/4, expected -1/4: ok
+A k=3/2: u*=2**(3/5)*3**(2/5)*a**(2/5)/(2*D**(1/5)), min=5*2**(3/5)*3**(2/5)*a**(2/5)/(6*D**(1/5)), D-exponent=-1/5, expected -1/5: ok
+B: max over grid of total/(gam^-1/2 eps) = 3.0211 (must stay bounded; bound 4 expected)
+B: slopes of optimal total in gam: [-0.458, -0.486, -0.495]
+C power 0.5: slopes [-0.25222, -0.25071, -0.25023, -0.25007], expected -0.25
+   u=D^-1/4, D=1e16: error*D^(1/4) = 4.0925693, error*D^(1/8) = 0.040925693
+   u=D^-1/4, D=1e24: error*D^(1/4) = 4.0798413, error*D^(1/8) = 0.0040798413
+C power 1.0: slopes [-0.2027, -0.20111, -0.20045, -0.20018], expected -0.2
+   u=D^-1/4, D=1e16: error*D^(1/4) = 403.25, error*D^(1/8) = 4.0325
+   u=D^-1/4, D=1e24: error*D^(1/4) = 4003.25, error*D^(1/8) = 4.00325
+RESULT: PASS

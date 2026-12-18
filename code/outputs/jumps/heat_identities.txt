@@ -1,0 +1,7 @@
+PASS quadratic reduction: D0'=2bD0[U]D0, L'=2bL[U]D0, c'=tr([U]D0), A=L[U]L' give the backward equation
+PASS (36) first line: u_z = -A:D^2u - (beta-b) b u |grad G|_A^2
+PASS (36) second line: w_z = A:D^2w + (beta-b){b w|grad G|^2 - 2u^{-1}div(u w A grad G)}
+PASS D^2 log u = b D^2 G
+PASS Hessian drift along the tilted process is -2 beta K[U]K (1-d)
+PASS gradient has zero drift along the tilted process (martingale)
+RESULT: PASS

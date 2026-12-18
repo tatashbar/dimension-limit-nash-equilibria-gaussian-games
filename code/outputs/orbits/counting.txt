@@ -1,0 +1,8 @@
+PASS p_m(q) * pi = p_ell(q)^b exactly (400 random cases, both sides)
+PASS pi >= exp(-b d log(ell+1)) per side
+PASS rounding gives ||v-q||_1 <= 2d/ell with denominator ell
+PASS number of changed letters <= m d/ell under the shared-count coupling
+PASS types inequality 0 <= P(sum) - max P <= log(#types)/(D theta) on random data
+PASS E_Pi Z_bal^theta >= pi Z^theta
+PASS phi(t)/Phi(t) <= 1+|t| on [-60,60] (grid 0.01; max ratio 0.983880)
+RESULT: PASS

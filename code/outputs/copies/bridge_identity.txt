@@ -1,0 +1,6 @@
+L(0) = E log Z(G)                = -0.8052200335
+p(0) = min (f_1 + w^2/2)          = -0.6988025513
+int int E(lambda,u)               = 0.1064174821
+p(0) - int int E - L(0)           = 6.328e-15
+curvature >= s^2/(lambda(s^2+c)) on the grid: True
+RESULT: PASS

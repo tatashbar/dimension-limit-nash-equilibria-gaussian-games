@@ -1,0 +1,7 @@
+PASS det [[E_zz,E_zpsi],[E_zpsi,E_psipsi]] = c[(-c_z)(A - Lc) - c]
+PASS E_psipsi = c sum g_i p_i (p_i - s_{i,psi}) equals c A + L c^2 (1 - L c_z)
+PASS E_zpsi = -c sum g_i p_i s_{i,z} = -c(1 - L c_z)
+PASS (-c_z)(A-Lc) >= c with c>0, -c_z>=0 forces -c_z>0 and A>Lc for EVERY real L (not only L>=0)
+PASS (48): surviving continuous term is psi M:Y' dx
+PASS moving-jump term -H(x_i):DeltaM_i xdot_i (fd -0.132035, formula -0.132035)
+RESULT: PASS

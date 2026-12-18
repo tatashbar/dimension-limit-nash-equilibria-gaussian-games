@@ -1,0 +1,16 @@
+
+D=1.0 theta=0.6 k=1 lam=0.8 h=0.3 u=0.0900: Phi'(u) numeric=2.81297121e-02  (1-b)/(4kD)E|p1-p2|^2=2.81297118e-02  rel.diff=1.3e-08
+
+D=1.0 theta=0.6 k=1 lam=0.8 h=0.3 u=0.2100: Phi'(u) numeric=6.88789770e-02  (1-b)/(4kD)E|p1-p2|^2=6.88789758e-02  rel.diff=1.8e-08
+   Phi(h)-Phi(0)=1.4832350222e-02  integral of cost=1.4832349989e-02  diff=2.3e-10;  Phi(0)-F(lambda,C)=-5.5e-07; cost>=0: True
+
+D=3.0 theta=0.45 k=2 lam=0.5 h=0.2 u=0.0600: Phi'(u) numeric=1.15165160e-02  (1-b)/(4kD)E|p1-p2|^2=1.15165167e-02  rel.diff=5.9e-08
+
+D=3.0 theta=0.45 k=2 lam=0.5 h=0.2 u=0.1400: Phi'(u) numeric=2.46709116e-02  (1-b)/(4kD)E|p1-p2|^2=2.46709118e-02  rel.diff=6.6e-09
+   Phi(h)-Phi(0)=3.5744633285e-03  integral of cost=3.5744633287e-03  diff=-1.7e-13;  Phi(0)-F(lambda,C)=8.2e-09; cost>=0: True
+
+D=2.0 theta=0.9 k=4 lam=1.0 h=0.5 u=0.1500: Phi'(u) numeric=1.23156542e-02  (1-b)/(4kD)E|p1-p2|^2=1.23156543e-02  rel.diff=1.4e-08
+
+D=2.0 theta=0.9 k=4 lam=1.0 h=0.5 u=0.3500: Phi'(u) numeric=2.53959279e-02  (1-b)/(4kD)E|p1-p2|^2=2.53959279e-02  rel.diff=2.2e-09
+   Phi(h)-Phi(0)=9.3348446781e-03  integral of cost=9.3348468979e-03  diff=-2.2e-09;  Phi(0)-F(lambda,C)=-3.9e-07; cost>=0: True
+RESULT: PASS

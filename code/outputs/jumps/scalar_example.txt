@@ -1,0 +1,20 @@
+PASS q=1 solves
+PASS q=2 solves
+PASS M'(1) = 1-kappa/3
+PASS M'(2) = 1-2kappa/3
+  g' on [0,1]: max 2/3  min -7/27
+PASS min of M' on [1,2] is 1-2kappa/3 > 0 for kappa in (0,1]
+PASS area = kappa/36
+PASS d/dq A = (q-y) - M(q)
+PASS A(q-,y0) - A(q+,y0) = kappa/36
+PASS 1-M' at q=1 equals kappa/3
+PASS kappa=0.05 y=0.4990: q-=0.950264 q+=1.967394, dValue/dc=3.784e-04>0
+PASS kappa=0.05 y=0.5000: q-=1.000000 q+=2.000000, dValue/dc=1.389e-03>0
+PASS kappa=0.05 y=0.5010: q-=1.090607 q+=2.028006, dValue/dc=2.365e-03>0
+PASS kappa=0.30 y=0.4990: q-=0.990373 q+=1.994936, dValue/dc=7.331e-03>0
+PASS kappa=0.30 y=0.5000: q-=1.000000 q+=2.000000, dValue/dc=8.333e-03>0
+PASS kappa=0.30 y=0.5010: q-=1.010432 q+=2.004939, dValue/dc=9.331e-03>0
+PASS kappa=1.00 y=0.4990: q-=0.997035 q+=1.998494, dValue/dc=2.678e-02>0
+PASS kappa=1.00 y=0.5000: q-=1.000000 q+=2.000000, dValue/dc=2.778e-02>0
+PASS kappa=1.00 y=0.5010: q-=1.003037 q+=2.001494, dValue/dc=2.878e-02>0
+RESULT: PASS

@@ -1,0 +1,12 @@
+Phi_theta(0) = -theta/2 + sqrt(theta**2 - 4*theta + 4)/2 (theta<1)
+theta^2+4h-(2-theta)^2 = 0 -> Phi(0) = (2-theta-theta)/2 = h
+R(c,c(1-q)) - c Phi(q) simplifies to 0
+dPhi/dq = 2*q*(theta - 1)/sqrt(theta**2 + 4*(q**2 - 1)*(theta - 1))
+Phi - 2h(1-q^2)/(sqrt(.)+theta) = 0
+h rho^2/s^2 + h^2 rho^2/(theta s^2) - h rho^2/(theta s^2) = 0
+samples: 20000 {'first': 12277, 'second': 9053, 'bound': 20000, 'mono': 0, 'new': 1089}
+example theta=1/2, s^2=1/5, r=1/2, q=19/20: first False, second False, 17.1 True
+s^2=1/100: rho^2 = 0.266 s^2 passes 17.1: True; second test: False
+s^2=1/10000: rho^2 = 0.263 s^2 passes 17.1: True; second test: False
+s^2=1/1000000: rho^2 = 0.263 s^2 passes 17.1: True; second test: False
+RESULT: PASS

@@ -1,0 +1,4 @@
+PASS 48 two-copy cost integrals for quadratic log likelihoods
+PASS 36 endpoint covariance, determinant and regression checks
+PASS 21 exact-form contrast spectra against numerical eigenvalues
+RESULT: PASS

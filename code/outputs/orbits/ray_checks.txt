@@ -1,0 +1,9 @@
+PASS Hoelder: sum_l x_l^{3/2} <= n when sum x_l^2 = n (2000 random vectors)
+PASS barrier step: Lambda <= K/R contradicts the bound K (2000 random K, delta)
+PASS hence Lambda > K/R = delta^2/(16K)
+PASS radial equation 2G_j = s^2 W_{i,*} - s^{-2} - E[x V'] (with s^2+t^2=1)
+PASS E x^{3/2} <= 1 when E x^2 = 1 (so |E x V'| <= 3delta/2 + delta = 5delta/2)
+PASS Lambda_j > 0 with yhat_j PSD forces G_j < 0
+PASS Corollary 16.8 trimming bound c = sqrt(eta/2) (3000 random monotone paths)
+PASS 2 Delta y_i >= t^2 c I (stronger than the stated (1-|r|) t^2 c I)
+RESULT: PASS

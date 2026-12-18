@@ -1,0 +1,11 @@
+h=1                    E_th[LHS]=+0.13209  E_th[LHS-RHS]=+1.72e-03  se=1.5e-03  z=+1.18
+h=1 (score form)       E_th[LHS]=+0.13209  E_th[LHS-RHS]=+1.72e-03  se=1.5e-03  z=+1.18
+h=x1                   E_th[LHS]=+0.08316  E_th[LHS-RHS]=+1.71e-03  se=1.3e-03  z=+1.28
+h=x1 (score form)      E_th[LHS]=+0.08316  E_th[LHS-RHS]=+1.71e-03  se=1.3e-03  z=+1.28
+dm1                    E_th[LHS]=-0.43165  E_th[LHS-RHS]=-5.00e-04  se=9.8e-04  z=-0.51
+dm1: finite difference of sample pressure = -0.4316496, sample tilted direct derivative = -0.4316496
+negative control (h0 replaced by 1): E_th[LHS-RHS]=+1.141e-01  se=9.8e-04  z=+116.0  (must be rejected)
+negative control (sign of r term flipped): E_th[LHS-RHS]=-1.252e-01  se=1.2e-03  z=-100.5  (must be rejected)
+Monte Carlo test (200000 samples) of exact finite-size identities; |z| < 4.5 required;
+the finite-difference line is exact on the sample (common random numbers).
+RESULT: PASS

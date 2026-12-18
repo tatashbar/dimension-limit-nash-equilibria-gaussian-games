@@ -1,0 +1,2 @@
+PASS 1296 exact signed covariance transports and terminal bounds
+RESULT: PASS

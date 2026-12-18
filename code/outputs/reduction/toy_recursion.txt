@@ -1,0 +1,15 @@
+PASS (3) field derivative = E Q_L - omega sum_{l>=k} E Q_l (finite differences)  max err 9.47e-09
+PASS (4)-type signal derivative with root power theta (finite differences)  fd -0.041944397 formula -0.041944397
+PASS Lemma 4.1 field integration-by-parts identity  lhs -0.500790520 rhs -0.500790516
+PASS Lemma 4.1 signal integration-by-parts identity  lhs -0.050333276 rhs -0.050333276
+PASS Lemma 4.1 forms B_l lie in [theta, 1]  ratios 0.9549, 0.9575
+PASS m_l = grad_Y F_l = E[p|F_l] (l=0,1)  max err 3.91e-08
+PASS Lemma 4.2 recursion E A_k - E A_{k-1} = omega E Q_k (k=1)  max err 2.35e-08
+PASS Lemma 4.2: E V_k = T:E A_{k-1} (k=1) and E V_L = E T:Q_L (terminal)  max err 1.90e-08
+PASS Section 4.4: K_l - theta V_l + s^{-2}E22 >= 0  min eigenvalue -2.015e-07
+PASS Section 4.4 regression lower bound (level 1, all g nodes)  min(lhs-rhs) 8.49e-04
+PASS Lemma 4.2 Jensen lower bound P(z)-P(0) >= theta^{-1} log E e^{theta(H(z)-H(0))}  min gap 7.84e-04
+PASS Section 4.2 semiconvexity: Phi'' >= E[H''] along the exact segment  min gap 1.39e+00
+PASS Section 4.5 terminal integration: variance s^2+2dy^ww, score shift 2dy^xw x, factor e^{dy^xx x^2}
+PASS Section 4.6 slack identity E[a w] = -1
+RESULT: PASS

@@ -1,0 +1,28 @@
+df=1 L=5 q=12 rep=0: |d1-ES|=1.54e-13 |d2-formula|=4.96e-10 d2=-0.000390 VarS=0.012952 T=0.000044 4sum=0.036875 slack20.3=0.037309 EVar(S|g,s)=0.012908 2E|grad|^2=0.036875 |E|grad|^2-2D sum v^2 dB*|=2.91e-16
+df=1 L=5 q=12 rep=1: |d1-ES|=3.23e-13 |d2-formula|=1.16e-09 d2=-0.005604 VarS=0.042698 T=0.000462 4sum=0.127906 slack20.3=0.133972 EVar(S|g,s)=0.042236 2E|grad|^2=0.127906 |E|grad|^2-2D sum v^2 dB*|=1.18e-15
+df=1 L=5 q=12 rep=2: |d1-ES|=3.09e-14 |d2-formula|=1.10e-09 d2=-0.000006 VarS=0.000200 T=0.000001 4sum=0.000470 slack20.3=0.000477 EVar(S|g,s)=0.000200 2E|grad|^2=0.000470 |E|grad|^2-2D sum v^2 dB*|=3.20e-18
+df=1 L=5 q=16 rep=0: |d1-ES|=3.22e-13 |d2-formula|=1.96e-10 d2=-0.000047 VarS=0.003200 T=0.000027 4sum=0.010054 slack20.3=0.010128 EVar(S|g,s)=0.003173 2E|grad|^2=0.010054 |E|grad|^2-2D sum v^2 dB*|=5.97e-16
+df=1 L=5 q=16 rep=1: |d1-ES|=4.61e-14 |d2-formula|=8.59e-10 d2=-0.000903 VarS=0.016425 T=0.000196 4sum=0.042425 slack20.3=0.043523 EVar(S|g,s)=0.016229 2E|grad|^2=0.042425 |E|grad|^2-2D sum v^2 dB*|=1.39e-15
+df=1 L=5 q=16 rep=2: |d1-ES|=4.58e-14 |d2-formula|=3.61e-10 d2=-0.000016 VarS=0.002539 T=0.000000 4sum=0.009218 slack20.3=0.009234 EVar(S|g,s)=0.002539 2E|grad|^2=0.009218 |E|grad|^2-2D sum v^2 dB*|=2.34e-16
+df=2 L=4 q=5 rep=0: |d1-ES|=7.49e-14 |d2-formula|=5.81e-10 d2=0.000167 VarS=0.023195 T=0.000741 4sum=0.049632 slack20.3=0.050206 EVar(S|g,s)=0.022453 2E|grad|^2=0.049632 |E|grad|^2-2D sum v^2 dB*|=1.04e-17
+df=2 L=4 q=5 rep=1: |d1-ES|=2.41e-14 |d2-formula|=1.31e-10 d2=-0.000116 VarS=0.050140 T=0.000965 4sum=0.110045 slack20.3=0.111126 EVar(S|g,s)=0.049176 2E|grad|^2=0.110045 |E|grad|^2-2D sum v^2 dB*|=4.16e-17
+df=2 L=4 q=5 rep=2: |d1-ES|=9.90e-14 |d2-formula|=8.20e-11 d2=-0.000004 VarS=0.001060 T=0.000000 4sum=0.003023 slack20.3=0.003027 EVar(S|g,s)=0.001060 2E|grad|^2=0.003023 |E|grad|^2-2D sum v^2 dB*|=5.85e-18
+df=2 L=4 q=6 rep=0: |d1-ES|=2.07e-13 |d2-formula|=3.31e-10 d2=0.000011 VarS=0.000649 T=0.000015 4sum=0.001677 slack20.3=0.001682 EVar(S|g,s)=0.000634 2E|grad|^2=0.001677 |E|grad|^2-2D sum v^2 dB*|=0.00e+00
+df=2 L=4 q=6 rep=1: |d1-ES|=4.62e-13 |d2-formula|=1.14e-09 d2=0.000008 VarS=0.001903 T=0.000024 4sum=0.004202 slack20.3=0.004218 EVar(S|g,s)=0.001879 2E|grad|^2=0.004202 |E|grad|^2-2D sum v^2 dB*|=1.73e-18
+df=2 L=4 q=6 rep=2: |d1-ES|=1.06e-13 |d2-formula|=1.25e-10 d2=0.000304 VarS=0.044135 T=0.001023 4sum=0.098602 slack20.3=0.099321 EVar(S|g,s)=0.043112 2E|grad|^2=0.098602 |E|grad|^2-2D sum v^2 dB*|=9.71e-17
+df=1 L=6 q=9 rep=0: |d1-ES|=7.90e-14 |d2-formula|=2.30e-10 d2=-0.000073 VarS=0.002759 T=0.000002 4sum=0.010654 slack20.3=0.010729 EVar(S|g,s)=0.002757 2E|grad|^2=0.010654 |E|grad|^2-2D sum v^2 dB*|=2.17e-16
+df=1 L=6 q=9 rep=1: |d1-ES|=5.60e-14 |d2-formula|=5.20e-10 d2=-0.000082 VarS=0.003833 T=0.000011 4sum=0.010981 slack20.3=0.011074 EVar(S|g,s)=0.003821 2E|grad|^2=0.010981 |E|grad|^2-2D sum v^2 dB*|=2.17e-16
+df=1 L=6 q=9 rep=2: |d1-ES|=2.54e-13 |d2-formula|=5.78e-10 d2=-0.000021 VarS=0.004855 T=0.000000 4sum=0.015614 slack20.3=0.015635 EVar(S|g,s)=0.004855 2E|grad|^2=0.015614 |E|grad|^2-2D sum v^2 dB*|=2.44e-16
+grid derivative df=1 q=20 level 1: FD=-0.02013683 formula=-0.02013683 err=5.27e-10
+grid derivative df=1 q=20 level 2: FD=-0.00678894 formula=-0.00678894 err=1.46e-10
+grid derivative df=1 q=20 level 3: FD=-0.01561137 formula=-0.01561137 err=3.18e-10
+grid derivative df=1 q=20 level 4: FD=0.00000004 formula=-0.00000000 err=3.72e-08
+grid derivative df=1 q=20 level 5: FD=-0.42168596 formula=-0.42168593 err=3.81e-08
+grid derivative df=2 q=10 level 1: FD=-0.02170550 formula=-0.02170549 err=2.88e-09
+grid derivative df=2 q=10 level 2: FD=-0.00000039 formula=-0.00000000 err=3.90e-07
+grid derivative df=2 q=10 level 3: FD=-0.29005003 formula=-0.29005042 err=3.90e-07
+grid derivative df=2 q=12 level 1: FD=-0.08073508 formula=-0.08073508 err=1.49e-09
+grid derivative df=2 q=12 level 2: FD=-0.00000000 formula=-0.00000000 err=4.56e-10
+grid derivative df=2 q=12 level 3: FD=-0.29503101 formula=-0.29503101 err=2.53e-10
+zero-increment insertion: p=-0.301413611052 p_inserted=-0.301413611052 diff=0.0e+00
+RESULT: PASS

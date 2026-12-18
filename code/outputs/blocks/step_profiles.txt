@@ -1,0 +1,8 @@
+(test) lattice toy, theta=0.40
+(i) L= 8 max|K_k - identity|=1.3e-09  max(E[K_L|X_k]-K_k)=0.0e+00  max(K_k-E[K_L+m_L^2|X_k])=0.0e+00
+(i) L=16 max|K_k - identity|=1.2e-09  max(E[K_L|X_k]-K_k)=0.0e+00  max(K_k-E[K_L+m_L^2|X_k])=0.0e+00
+(i) L=32 max|K_k - identity|=1.0e-09  max(E[K_L|X_k]-K_k)=0.0e+00  max(K_k-E[K_L+m_L^2|X_k])=0.0e+00
+(ii) upper f (L=8..128): 0.93902137 0.92762383 0.92199588 0.91919949 0.91780567
+(ii) lower f (L=8..128): 0.90825076 0.91155552 0.91378711 0.91505094 0.91572029
+(ii) L*gap: 0.24616 0.25709 0.26268 0.26551 0.26693
+RESULT: PASS

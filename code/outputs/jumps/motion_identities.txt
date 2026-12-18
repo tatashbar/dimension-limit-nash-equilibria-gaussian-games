@@ -1,0 +1,6 @@
+PASS 240 exact scale determinant cancellations
+PASS 128 split and coalesced area identities
+PASS 128 exact power-derivative summation identities
+PASS scalar localized Hessian 4/3 with final squared L2 norm 0.01957945
+PASS 240 synthetic projections and normalized spectra
+RESULT: PASS

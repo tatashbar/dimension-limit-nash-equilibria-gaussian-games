@@ -1,0 +1,8 @@
+PASS trace pairing symmetric under calL (self-adjointness of A)
+PASS calL maps psd to psd for |r|<=1 (exact)
+PASS (4) terminal trace equals the Gaussian second-derivative sum (exact)
+PASS (7) conditional-mean tensors reproduce tr(Q_{1,l}L(Q_{2,l})) (exact)
+PASS (7) ||Cov(U,X)||_F^2 <= ||Cov U||_op tr Cov X (random)
+PASS Section 4.4: lambda_max(H) <= 2 tr[H M^{-1} H] + C_k (random)  max excess -9.38e-02
+PASS (9) terminal correction t^2/(2s^2) restores calL(Cov) (exact)
+RESULT: PASS

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games"
+authors:
+  - family-names: "Atashbar"
+    given-names: "Tohid"
+    orcid: "https://orcid.org/0009-0006-9907-2777"
+version: "1.0"
+date-released: "2026-12-18"
+license: CC-BY-4.0
+repository-code: "https://github.com/tatashbar/dimension-limit-nash-equilibria-gaussian-games"
+abstract: "We study the number N_n(r) of pure and mixed Nash equilibria of an n by n game with independent Gaussian payoff pairs of within-cell correlation r, and the means a_n(r) of L_n = (1/n) log N_n. The normalized logarithm L_n is known to concentrate about a_n on the whole interval [-1,1], and the means are equicontinuous; whether a_n(r) converges is open except near zero sum, near r=0 under a computer-assisted hypothesis, and, with computer assistance, on an open interval about -9/20. This text proves conditions that any failure of convergence must satisfy. The set of subsequential limits of a_n is compact and connected, so a failure gives a gap on an open interval of correlations. Such a gap passes to a smoothed power moment and then to a fixed block repeated a growing number of times. In the fixed block a failure forces an interval of critical values of a one-block variational problem; at an affine probe, paths with a continuous stationary prefix give only a null set of values; at an affine or analytic probe every stationary path has finitely many jumps; the area defect of a jump of size h is at most a constant times h^4; and at an interior scale maximum a jump of nonzero area must move, subject to a determinant inequality. Later sections show that a failure forces a unit eigenvalue of a normalized response matrix, detected by one fixed polynomial test; reduce the question to finite orbits, where an angular condition gives convergence of the orbit pressures and a gap forces a statistic that stays predictable under Gaussian noise; restrict, under named hypotheses, the strategy means and the one-site responses; compare matrix laws through negatively correlated copies and strongly log-concave interpolation; and separate two sources of the response, one of which must be positive. Inputs not proved here are stated as named hypotheses. No statement is computer assisted. Existence of the limit of a_n(r) at every correlation remains open. The text belongs to a series with our texts 'The Typical Number of Nash Equilibria in Gaussian Bimatrix Games' (version 1.4, doi:10.5281/zenodo.25341317), 'Finite-Variance Universality for the Typical Number of Nash Equilibria' (version 1.2, doi:10.5281/zenodo.25362771), 'Payoff Correlation and the Typical Number of Nash Equilibria' (version 1.3, doi:10.5281/zenodo.25363143), 'Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range' (version 1.1, doi:10.5281/zenodo.25365353) and 'The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20' (version 1.0, doi:10.5281/zenodo.25370097). The paper has not yet been peer reviewed."
+keywords:
+  - random games
+  - Nash equilibria
+  - bimatrix games
+  - number of equilibria
+  - correlated payoffs
+  - dimension limit

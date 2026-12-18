@@ -1,0 +1,8 @@
+A. (59),(60) from the terminal identity: PASS
+B. joint translation derivative = -t^2 h sum_i L_i(Dw_j - (r/h)D(eta_i RU_j)): PASS
+C. exact expansions of (59) between upper and lower law (400 exact cases): PASS
+D. Gram residual inequality, 2x2 inverse norm, terminal determinant bound: PASS
+E. far-pair bound N(1-rho^2) >= |x^s-x^t|^2/(2D) (300 exact cases): PASS
+F. fixed-word score covariance <= A/theta (300 random cases): PASS
+G. sign identities: PASS
+RESULT: PASS

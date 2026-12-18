@@ -1,0 +1,19 @@
+A. area formula agrees with the general sphere formula: True
+   n=    1: max_k |error|/log(2n) = 1.4427
+   n=    2: max_k |error|/log(2n) = 1.2213
+   n=    3: max_k |error|/log(2n) = 1.1713
+   n=    5: max_k |error|/log(2n) = 1.1333
+   n=   10: max_k |error|/log(2n) = 1.1024
+   n=   31: max_k |error|/log(2n) = 1.0744
+   n=  100: max_k |error|/log(2n) = 1.0579
+   n=  316: max_k |error|/log(2n) = 1.0476
+   n= 1000: max_k |error|/log(2n) = 1.0404
+   n= 4000: max_k |error|/log(2n) = 1.0341
+A. uniform constant C ~ 1.443
+B. lam=  -5: sup ~ 1.735e+00
+B. lam= -10: sup ~ 3.884e-01
+B. lam= -20: sup ~ 1.445e-02
+B. lam= -40: sup ~ 1.843e-05
+B. lam= -80: sup ~ 2.985e-11
+C. cap-argument inequalities hold on the grid: True
+RESULT: PASS

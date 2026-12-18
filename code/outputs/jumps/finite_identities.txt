@@ -1,0 +1,4 @@
+PASS 20 exact product remainder identities
+PASS 4040 complex covariance bounds for the heat multiplier
+PASS 9 exact zero-integral rates on toy scalar intervals
+RESULT: PASS

@@ -1,0 +1,13 @@
+orbits A,B: m=1 D=2 p_D(0)=-1.190820236592 |grad|=3.3e-16
+orbits A,B: m=2 D=4 p_D(0)=-1.202609071526 |grad|=5.5e-11
+orbits A,B: m=3 D=6 p_D(0)=-1.206538683171 |grad|=1.3e-10
+orbits A,B: m=2: text formula p_n(0)+(1/n-1/D)log(1-r^2t^4)/2 = -1.202609071526; computed - formula = 2.220e-16
+orbits A,B: m=3: text formula p_n(0)+(1/n-1/D)log(1-r^2t^4)/2 = -1.206538683171; computed - formula = 0.000e+00
+orbits A,A: m=1 D=2 p_D(0)=-1.295759986883 |grad|=2.0e-16
+orbits A,A: m=2 D=4 p_D(0)=-1.307548821817 |grad|=5.8e-16
+orbits A,A: m=3 D=6 p_D(0)=-1.311478433461 |grad|=1.2e-15
+orbits A,A: m=2: text formula p_n(0)+(1/n-1/D)log(1-r^2t^4)/2 = -1.307548821817; computed - formula = 2.220e-16
+orbits A,A: m=3: text formula p_n(0)+(1/n-1/D)log(1-r^2t^4)/2 = -1.311478433461; computed - formula = 0.000e+00
+control singleton r=0: p_2(0)=-0.693147180560 p_6(0)=-0.693147180560 diff=-2.22e-16
+Interpretation: FAIL means equation (95) is not an identity for these admissible orbits.
+RESULT: PASS

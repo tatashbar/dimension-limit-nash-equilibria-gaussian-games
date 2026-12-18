@@ -1,0 +1,20 @@
+l=1 k=2: diag=1 True; spectrum max err 0.0e+00; (1/k)logdet(I+aC_end)=0.9781070121 sum formula=0.9781070121; total cost=0.218293
+l=2 k=4: diag=1 True; spectrum max err 8.9e-16; (1/k)logdet(I+aC_end)=0.9553577553 sum formula=0.9553577553; total cost=0.241042
+l=3 k=8: diag=1 True; spectrum max err 4.4e-16; (1/k)logdet(I+aC_end)=0.9135415097 sum formula=0.9135415097; total cost=0.282858
+l=4 k=16: diag=1 True; spectrum max err 1.3e-15; (1/k)logdet(I+aC_end)=0.8656923813 sum formula=0.8656923813; total cost=0.330707
+l=5 k=32: diag=1 True; spectrum max err 2.7e-15; (1/k)logdet(I+aC_end)=0.8158276622 sum formula=0.8158276622; total cost=0.380572
+l=6 k=64: diag=1 True; spectrum max err 7.1e-15; (1/k)logdet(I+aC_end)=0.7663895105 sum formula=0.7663895105; total cost=0.430010
+l=7 k=128: diag=1 True; spectrum max err 2.3e-14; (1/k)logdet(I+aC_end)=0.7190951132 sum formula=0.7190951132; total cost=0.477305
+l=8 k=256: diag=1 True; spectrum max err 4.3e-14; (1/k)logdet(I+aC_end)=0.6750261440 sum formula=0.6750261440; total cost=0.521374
+l=9 k=512: diag=1 True; spectrum max err 6.5e-14; (1/k)logdet(I+aC_end)=0.6347072275 sum formula=0.6347072275; total cost=0.561692
+l=20: 2^-l log det(I+aC_end) = 3.829959e-01; total cost = 0.81340379; limit theta^-1 log(1+theta a) = 1.19639966
+l=40: 2^-l log det(I+aC_end) = 2.343848e-01; total cost = 0.96201489; limit theta^-1 log(1+theta a) = 1.19639966
+l=80: 2^-l log det(I+aC_end) = 1.392461e-01; total cost = 1.05715359; limit theta^-1 log(1+theta a) = 1.19639966
+l=160: 2^-l log det(I+aC_end) = 8.076554e-02; total cost = 1.11563411; limit theta^-1 log(1+theta a) = 1.19639966
+l=320: 2^-l log det(I+aC_end) = 4.595951e-02; total cost = 1.15044014; limit theta^-1 log(1+theta a) = 1.19639966
+l=1: move costs [0.218293]; min 2.183e-01; sum 0.21829264
+l=3: move costs [0.05162  0.100608 0.13063 ]; min 5.162e-02; sum 0.28285815
+l=6: move costs [0.016943 0.043705 0.068534 0.088483 0.102292 0.110054]; min 1.694e-02; sum 0.43001014
+l=9: move costs [0.008357 0.024524 0.042693 0.059916 0.073878 0.083427 0.088658 0.090431
+ 0.089809]; min 8.357e-03; sum 0.56169243
+RESULT: PASS

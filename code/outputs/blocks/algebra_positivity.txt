@@ -1,0 +1,7 @@
+(i) det L(X) identity: True; calT self-adjoint: True; Cor 8.5 endpoint identity: True; trapezoid: True
+(ii) with xx,xw,ww blocks: T nonzero on PSD: True, T^2 strongly positive on rank-one and projector inputs: True
+     without xw blocks: T^2 fails strong positivity: True, T^4 also fails: True (role of K_xw != 0)
+(iii) (A) relative least singular value over 200 random positive maps: at radius one 4.986e-02, below 9.698e-02; order-norm bound of Prop 7.3 holds: True
+(iv) continuous prefix: delta(explicit part) + claimed delta f, for Nz=400,1600,6400: 4.30e-06 (scale 1.42e+00), 2.66e-07 (scale 1.42e+00), 1.60e-08 (scale 1.42e+00)
+(iv) one jump: total first variation vs a_j*delta b_j for Nz=400,1600,6400: 5.263092e-03 vs 5.281217e-03, 5.280118e-03 vs 5.281248e-03, 5.281170e-03 vs 5.281250e-03; max|D_j - calT(M_j(1)-M_j(0))| = 2.2e-16
+RESULT: PASS

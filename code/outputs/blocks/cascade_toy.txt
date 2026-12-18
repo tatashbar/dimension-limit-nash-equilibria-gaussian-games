@@ -1,0 +1,11 @@
+theta=0.40 lattice spacing=0.005 half-width=12
+L=  8 mass_err=2.2e-16 (a) rel.err prefix=1.37e-09 terminal=1.41e-11 | (b) d2f/dy_l^2 / (-2 omega E K^2)=0.8804  L^2*offdiag=0.1585
+L= 16 mass_err=2.2e-16 (a) rel.err prefix=5.28e-09 terminal=5.34e-11 | (b) d2f/dy_l^2 / (-2 omega E K^2)=0.9406  L^2*offdiag=0.1593
+L= 32 mass_err=2.2e-16 (a) rel.err prefix=1.81e-09 terminal=4.08e-10 | (b) d2f/dy_l^2 / (-2 omega E K^2)=0.9704  L^2*offdiag=0.1596
+L= 64 mass_err=2.2e-16 (a) rel.err prefix=8.24e-08 terminal=9.82e-10 | (b) d2f/dy_l^2 / (-2 omega E K^2)=0.9852  L^2*offdiag=0.1598
+      (b) |ratio-1| at L=64: 0.0148
+(e) (df/db_l)/(Delta_l E[m_{l-1}^2]) for L=16,32,64,128: 1.00820 1.00414 1.00208 1.00104
+(c) spike |d3f/dy_l^3|/omega for L=8,16,32,64: 0.1400 0.1309 0.1268 0.1250
+(c) rough |d3f|/(|h_L|^3+sum omega|h_i|^3), worst of 3: 0.2442 0.4329 0.3402 0.4149
+(d) mixed |D3f(h,k,k)|/(|h|_inf |k|_2^2), worst of 9 (smooth/rough mixes): 0.1096 0.0743 0.0967 0.0903
+RESULT: PASS

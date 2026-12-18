@@ -1,0 +1,7 @@
+A. layer completion: residual depends on nothing in (x,Yx,Yw,c)
+B. active coefficient identity residual: 0
+C. IBP difference residual: 0
+D1. capped radial identity residual (t^2=1-s^2): 0
+D2. Theorem 16.6 radial identity residual: 0
+E. Legendre identity residual: 0
+RESULT: PASS

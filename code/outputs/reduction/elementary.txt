@@ -1,0 +1,15 @@
+PASS 3.1 covariance sandwich (exact, 1442 rational cases)
+PASS 3.1 conditional Jensen chain on a toy (quadrature)
+PASS 3.1 density-to-tail C(1+|z|) bound (grid, |z|<=200)  max of s^2*C/(1+T) = 0.878
+PASS 3.1 Gaussian tail e^{-DR^2/8}
+PASS 3.1 net reduction inequality (simulation)
+PASS 3.1 chi-square box probability >= c/sqrt(k)  c = 0.1600 (k<=20000)
+PASS 3.1 balancing probability e^{-C m log 2n}  max C = 0.497
+PASS 3.1 multiplier ratio c_{mk}/c_k^m = e^{O(m log 2n)}  max C = 0.963
+PASS 3.1 rotation entropy is O(n^{-1/4}) (ratio decreasing in n)  ratio*n^{1/4} at n=1e4, theta=0.05: 34.70
+PASS 3.1 sampling-without-replacement variance and |x-c|<=|x^2-c^2|/c (exact)
+PASS 3.1 order statistics and folding (exact/random)
+PASS 3.2 new inactivity test has mean Phi(u) >= Phi(-T)
+PASS 2.2 small-n Taylor (Hoeffding) bound, tilted variance <= (n log4)^2/4
+PASS 4.1 A+rR >= -r^2B/4 and A+B+2rR >= 0 (exact)
+RESULT: PASS

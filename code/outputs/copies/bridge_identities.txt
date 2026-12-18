@@ -1,0 +1,3 @@
+PASS 80 scalar endpoint and integrated prediction-error identities
+PASS 32 two-word entropy decompositions by Gaussian quadrature
+RESULT: PASS

@@ -1,0 +1,2 @@
+PASS 36 replicated fixed-word endpoints and Gaussian integrals at tolerance 1e-11
+RESULT: PASS

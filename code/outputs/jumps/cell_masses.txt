@@ -1,0 +1,4 @@
+PASS signed cells and terminal endpoint. Sum of squared atoms = 49/8
+PASS moving unit mass. Before averaging = 1, after averaging = 1/k
+PASS projection algebra in both experiments for j=0,...,9
+RESULT: PASS

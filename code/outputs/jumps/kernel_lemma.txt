@@ -1,0 +1,14 @@
+PASS 1-Re z^j <= j^2(1-Re z) on the disk (max excess 0.00e+00)
+PASS |1-z^j| <= j|1-z| on the disk (max excess 0.00e+00)
+  (38) on |zeta|=r_n: min Re J/(R|s|(1-Re zeta)) = 0.887 ; max |J|/(R|s|sqrt(1-Re zeta)) = 1.415
+PASS (38) constants are positive and finite
+  max over R,s,n,j of (1+j)^4 r_n^j ||Y_j|| / (R|s|) = 0.388
+PASS coefficient bound of Lemma 10.3 holds with a moderate constant
+  max over R,s,n,x of remainder / (R|s| a_n |x/s|^n) = 0.091  (48 cases below the 1e-12 noise floor skipped)
+PASS remainder bound (37) holds with a moderate constant
+  sup_j sum_l a_l a_{j-l} / a_j (sampled) = 2.6820 (limit 2 zeta(3) = 2.4041)
+PASS convolution bound C_0 finite
+PASS r_n^{-n} bounded (max 1.066667)
+PASS a_{n-1}/n <= C a_n (max ratio 8.000)
+PASS Duhamel integral bound: ratio to |x|^n at most 0.833
+RESULT: PASS

@@ -1,0 +1,15 @@
+lattice toy (theta=0.40, lattice 0.005); every number below is a test, not a proof
+(A) standard  L= 8 Phi=p^2      j= 4  d/dy_j E[Phi]=-4.942538e-04  formula=-4.942538e-04  rel.err=3.6e-09  ratio/omega=-0.0066
+(A) standard  L= 8 Phi=m_k^2 k= 6 j= 4  d/dy_j E[Phi]=-3.367438e-02  formula=-3.367438e-02  rel.err=5.9e-11  ratio/omega=-0.4490
+(A) standard  L=16 Phi=p^2      j= 8  d/dy_j E[Phi]=-6.026123e-04  formula=-6.026123e-04  rel.err=8.0e-09  ratio/omega=-0.0161
+(A) standard  L=16 Phi=m_k^2 k=12 j= 8  d/dy_j E[Phi]=-1.696960e-02  formula=-1.696960e-02  rel.err=1.4e-10  ratio/omega=-0.4525
+(A) standard  L=32 Phi=p^2      j=16  d/dy_j E[Phi]=-3.870692e-04  formula=-3.870691e-04  rel.err=3.8e-07  ratio/omega=-0.0206
+(A) standard  L=32 Phi=m_k^2 k=24 j=16  d/dy_j E[Phi]=-8.513385e-03  formula=-8.513385e-03  rel.err=3.0e-09  ratio/omega=-0.4540
+(A) irregular L= 8 Phi=p^2      j= 4  d/dy_j E[Phi]=-3.785174e-04  formula=-3.785175e-04  rel.err=8.4e-08  ratio/omega=-0.0074
+(A) irregular L= 8 Phi=m_k^2 k= 6 j= 4  d/dy_j E[Phi]=-2.291758e-02  formula=-2.291758e-02  rel.err=2.9e-11  ratio/omega=-0.4480
+(A) irregular L=16 Phi=p^2      j= 8  d/dy_j E[Phi]=-5.544619e-04  formula=-5.544619e-04  rel.err=5.3e-08  ratio/omega=-0.0131
+(A) irregular L=16 Phi=m_k^2 k=12 j= 8  d/dy_j E[Phi]=-1.915643e-02  formula=-1.915643e-02  rel.err=1.1e-09  ratio/omega=-0.4517
+(B) zero gap at j=6: |f(y_j+eta)-f(y_j-eta)|=0.0e+00, max_k |M_k change|=3.3e-16 (eta=0.006)
+(C) (dM_k/dy_j)/omega for L=8,16,32: -0.4490 -0.4525 -0.4540
+(C) (d2M_k/dy_i dy_j)/omega^2 for L=8,16,32: -0.2457 -0.2129 -0.1969
+RESULT: PASS

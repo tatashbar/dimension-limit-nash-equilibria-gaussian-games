@@ -1,0 +1,6 @@
+PASS G = P^{-1}Q equals the displayed exact matrix
+PASS polynomial identity used for g <= 1
+PASS g at q'=N equals ((b+w)(a+w)+r^2ab)/(ab+a+b+w)^2
+PASS random exact tests of G signs, 0<=g<=1, chi J formula and bound, diagonal bounds, payoff factor (3000 cases)
+PASS determinant >= (1-c^2)k1k2 and inverse norm O(1/M^2) (3000 random cases)
+RESULT: PASS

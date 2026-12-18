@@ -1,0 +1,3 @@
+PASS 120 full-ray completions, 1320 barrier checks and 120 radial eliminations
+PASS 200 field variance and positive definiteness checks
+RESULT: PASS

@@ -1,0 +1,17 @@
+(a) q=10: sum nu(C_i)^2 - sum atoms^2 = 7.796e-02  (bound 4.020e-01)
+(a) q=100: sum nu(C_i)^2 - sum atoms^2 = 7.796e-03  (bound 4.020e-02)
+(a) q=1000: sum nu(C_i)^2 - sum atoms^2 = 7.796e-04  (bound 4.020e-03)
+(a) q=10000: sum nu(C_i)^2 - sum atoms^2 = 7.796e-05  (bound 4.020e-04)
+(a) with C_q half-open the atom at e is lost: deficit 0.2483 vs atom^2 0.2500
+(b) q=10: mean-measure sum = 1.0000e-01 = mesh/(e-d) = 1.0000e-01; each realization gives 1
+(b) q=100: mean-measure sum = 1.0000e-02 = mesh/(e-d) = 1.0000e-02; each realization gives 1
+(b) q=1000: mean-measure sum = 1.0000e-03 = mesh/(e-d) = 1.0000e-03; each realization gives 1
+(c) delta=1/10: sup|nu(I)| ~ 0.604545  (largest atom 0.500000)
+(c) delta=1/100: sup|nu(I)| ~ 0.500000  (largest atom 0.500000)
+(c) delta=1/10000: sup|nu(I)| ~ 0.500000  (largest atom 0.500000)
+(d) quarter bound: worst ratio lhs/A over 2000 random instances = 0.2227 (must be <= 0.25)
+(e) projection identity with the iota*I_psi term: exact on 200 rational cases
+(e) example with iota=1, I_psi=1/3: pairing=1/2, corrected rhs=1/2, old rhs=0
+(f) scalar example: FD P_psipsi=1.01654, psi(x*)^2/b'(x*)=1.01654
+(g) monotone step approximation: L1 trace error <= mesh * Tr(y(1)-y(0)) on 50 random paths
+RESULT: PASS

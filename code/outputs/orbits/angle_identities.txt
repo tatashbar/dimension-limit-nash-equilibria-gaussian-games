@@ -1,0 +1,3 @@
+PASS 250 exact weighted completions, covariance inequalities and Schur reductions
+PASS 2295 paired-vector spectral bounds including partial matrix observations
+RESULT: PASS

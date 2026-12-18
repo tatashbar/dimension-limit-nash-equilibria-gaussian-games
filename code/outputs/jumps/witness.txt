@@ -1,0 +1,4 @@
+PASS 216 rational Vandermonde determinants and signed-area recoveries
+PASS 2160 corrected mixed-response identities and maximum-atom bounds over both experiments
+PASS two opposite areas invisible to the first test and separated by the second
+RESULT: PASS
