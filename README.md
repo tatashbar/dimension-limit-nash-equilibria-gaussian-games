@@ -49,9 +49,9 @@ bash replay.sh orbits     # one folder: reduction, blocks, jumps, orbits, copies
 - **Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range** (concentration of the log count uniformly over the closed correlation interval and equicontinuity of its mean; this text cites its version 1.1): https://github.com/tatashbar/concentration-number-nash-equilibria-gaussian-games , DOI https://doi.org/10.5281/zenodo.25365353 (all versions).
 - **The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20** (computer-assisted identification of the typical rate at r = -9/20 and on an open interval about it): https://github.com/tatashbar/typical-number-nash-equilibria-correlation-minus-9-20 , DOI https://doi.org/10.5281/zenodo.25370097 (all versions).
 
-## Citation
+## How to cite
 
-Tohid Atashbar (2026). The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games. Version 1.0, 18 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
+Atashbar, T. (2026). *The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games.* Version 1.0, 18 December 2026. https://doi.org/10.5281/zenodo.25400153 (all versions); https://github.com/tatashbar/dimension-limit-nash-equilibria-gaussian-games. See `CITATION.cff`.
 
 ## How this work was carried out
 
